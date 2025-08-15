@@ -1,3 +1,3 @@
 public class archivo {
-    String x = "Hola";
+    String x = "Hola, bye";
 }
